@@ -88,6 +88,12 @@ At this point the model should generate a complete and UASF Formatted Agent File
 
 ***
 
+### Third-Party Attributions:
+
+- `Core/DevSkills/criticalthink/` — adapted from [abagames/slash-criticalthink](https://github.com/abagames/slash-criticalthink), Copyright (c) 2025 abagames, MIT License. See `Core/DevSkills/criticalthink/LICENSE`.
+
+---
+
 ### Future Updates:
 
 ##### 1. Script setup with 4B Model for full suite creation

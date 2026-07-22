@@ -3,6 +3,13 @@ name: criticalthink
 description: Switches to "Critical Thinking Mode" to rigorously critique previous responses for hidden assumptions, logical fallacies, and risks. Triggered by requests to "critique", "analyze", "debug reasoning", or "evaluate".
 ---
 
+<!--
+Adapted from abagames/slash-criticalthink (https://github.com/abagames/slash-criticalthink)
+Copyright (c) 2025 abagames — MIT License (see ./LICENSE in this directory)
+Originally built as a /criticalthink custom command for Gemini CLI / Codex CLI;
+reformatted here for the UASF v8 Agent Skill format.
+-->
+
 # Critical Thinking
 
 Activates a skeptical, detail-oriented analyst persona to critique previous outputs, identifying weaknesses, assumptions, and risks.
